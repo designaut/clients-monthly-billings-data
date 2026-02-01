@@ -1,0 +1,31 @@
+{
+  "monthsAvailable": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12"
+  ],
+  "prices": {
+    "accommodation": 0,
+    "breakfast": 40,
+    "dinner": 50,
+    "lunch": 105,
+    "refund": -5,
+    "services": 0,
+    "snack-1": 20,
+    "snack-2": 20
+  },
+  "yearsAvailable": [
+    "2023",
+    "2024",
+    "2025"
+  ]
+}
