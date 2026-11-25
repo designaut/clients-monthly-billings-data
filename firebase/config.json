@@ -15,9 +15,9 @@
   ],
   "prices": {
     "accommodation": 0,
-    "breakfast": 40,
-    "dinner": 50,
-    "lunch": 105,
+    "breakfast": 45,
+    "dinner": 55,
+    "lunch": 130,
     "refund": -5,
     "services": 0,
     "snack-1": 20,

@@ -2,10 +2,10 @@
   "burda-vaclav": {
     "name": "Václav",
     "prices": {
-      "accommodation": 315,
+      "accommodation": 335,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 965,
       "snack-1": 20,
@@ -17,10 +17,10 @@
     "active": true,
     "name": "Petr",
     "prices": {
-      "accommodation": 300,
+      "accommodation": 320,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": 0,
       "services": 965,
       "snack-1": 20,
@@ -32,11 +32,11 @@
     "active": true,
     "name": "Jan",
     "prices": {
-      "accommodation": 300,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
-      "refund": 0,
+      "lunch": 130,
+      "refund": -5,
       "services": 525,
       "snack-1": 20,
       "snack-2": 20
@@ -47,10 +47,10 @@
     "active": true,
     "name": "Martina",
     "prices": {
-      "accommodation": 310,
+      "accommodation": 330,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": 0,
       "services": 525,
       "snack-1": 20,
@@ -62,10 +62,10 @@
     "active": true,
     "name": "René",
     "prices": {
-      "accommodation": 315,
+      "accommodation": 335,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 525,
       "snack-1": 20,
@@ -89,13 +89,13 @@
     "surname": "Loudová"
   },
   "michalikova-jana": {
-    "active": true,
+    "active": false,
     "name": "Jana",
     "prices": {
       "accommodation": 310,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": 0,
       "services": 525,
       "snack-1": 20,
@@ -107,10 +107,10 @@
     "active": true,
     "name": "Petra",
     "prices": {
-      "accommodation": 315,
+      "accommodation": 335,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 525,
       "snack-1": 20,
@@ -122,12 +122,12 @@
     "active": true,
     "name": "Filip",
     "prices": {
-      "accommodation": 315,
+      "accommodation": 335,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
-      "services": 175,
+      "services": 193,
       "snack-1": 20,
       "snack-2": 20
     },
@@ -137,12 +137,12 @@
     "active": true,
     "name": "Karel",
     "prices": {
-      "accommodation": 300,
+      "accommodation": 320,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": 0,
-      "services": 175,
+      "services": 193,
       "snack-1": 20,
       "snack-2": 20
     },
@@ -152,10 +152,10 @@
     "active": true,
     "name": "Adriana",
     "prices": {
-      "accommodation": 305,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 525,
       "snack-1": 20,
@@ -167,10 +167,10 @@
     "active": true,
     "name": "Petra",
     "prices": {
-      "accommodation": 305,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 965,
       "snack-1": 20,
@@ -182,10 +182,10 @@
     "active": true,
     "name": "Petr",
     "prices": {
-      "accommodation": 305,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 965,
       "snack-1": 20,
@@ -197,10 +197,10 @@
     "active": true,
     "name": "Tomáš",
     "prices": {
-      "accommodation": 305,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
       "services": 965,
       "snack-1": 20,
@@ -212,10 +212,10 @@
     "active": true,
     "name": "Ladislav",
     "prices": {
-      "accommodation": 305,
+      "accommodation": 325,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 155,
+      "lunch": 165,
       "refund": -5,
       "services": 525,
       "snack-1": 20,
@@ -227,12 +227,12 @@
     "active": true,
     "name": "Václav",
     "prices": {
-      "accommodation": 315,
+      "accommodation": 335,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": -5,
-      "services": 175,
+      "services": 193,
       "snack-1": 20,
       "snack-2": 20
     },
@@ -242,15 +242,45 @@
     "active": true,
     "name": "Jiří",
     "prices": {
-      "accommodation": 310,
+      "accommodation": 330,
       "breakfast": 45,
       "dinner": 55,
-      "lunch": 120,
+      "lunch": 130,
       "refund": 0,
       "services": 965,
       "snack-1": 20,
       "snack-2": 20
     },
     "surname": "Zelenka"
+  },
+  "visnicka-tomas": {
+    "active": true,
+    "name": "Tomáš",
+    "prices": {
+      "accommodation": 335,
+      "breakfast": 45,
+      "dinner": 55,
+      "lunch": 130,
+      "refund": -5,
+      "services": 525,
+      "snack-1": 20,
+      "snack-2": 20
+    },
+    "surname": "Višnička"
+  },
+  "syrovatkova-tereza": {
+    "active": true,
+    "name": "Tereza",
+    "prices": {
+      "accommodation": 335,
+      "breakfast": 45,
+      "dinner": 55,
+      "lunch": 130,
+      "refund": -5,
+      "services": 193,
+      "snack-1": 20,
+      "snack-2": 20
+    },
+    "surname": "Syrovátková"
   }
 }
